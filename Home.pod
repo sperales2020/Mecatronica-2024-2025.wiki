@@ -11,4 +11,6 @@ Hoy hemos aprendido las siguientes cosas:
 ### Trabajar con GitHub desde VSCode
 Lo primero que debemos hacer es **clonar nuestro repositorio** en VSCode desde GitHub y luego abrirlo en VSCode.
 
-Para hacer commits es muy sencillo, solo debemos pinchar en el icono de la parte izquierda (**SOURCE CONTROL**), que tiene una notificación indicando los cambios realizados, y escribimos un comentario indicando los cambios realizados (**commit**). Finalmente le damos al botón superior del **check** y **sincronizamos** en la parte inferior izquierda con nuestro repositorio remoto.
+Para hacer commits es muy sencillo, solo debemos pinchar en el icono de la parte izquierda (**SOURCE CONTROL**), que tiene una notificación indicando los cambios realizados, y escribimos un comentario indicando los cambios realizados (**commit**).
+
+Finalmente le damos al botón superior del **check** y **sincronizamos** en la parte inferior izquierda con nuestro repositorio remoto.
