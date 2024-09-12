@@ -24,7 +24,7 @@ Estudiante de 4º de Ingeniería Robótica del Software en búsqueda de una opor
 ### Formación académica
 
 ### Erasmus+
-##### SEPTIEMBRE DEL 2023-ACTUALIDAD, ZAGREB
+##### SEPTIEMBRE DEL 2023-2024, ZAGREB
 
 ### Universidad Rey Juan Carlos, Ingeniería de Robótica Software
 ##### SEPTIEMBRE DEL 2020-ACTUALIDAD, MADRID
