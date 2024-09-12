@@ -2,7 +2,7 @@
 <img width=300px src="https://github.com/user-attachments/assets/0523f0b9-b18a-484b-ad91-646869dd894a" alt="explode"></a>
 </div>
 
-Sofía Perales
+### **Sofía Perales Díez**
 
 ## Perfil profesional
 
