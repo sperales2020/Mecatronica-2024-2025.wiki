@@ -13,7 +13,7 @@ Estudiante de 4º de Ingeniería Robótica del Software en búsqueda de una opor
 * Enseñanza de matemáticas, lengua e inglés a alumnos de ESO y Bachillerato.
 * Aprendizaje didáctico y adaptado a las capacidades de cada alumno.
 
-### Formación académica
+## Formación académica
 
 ### Erasmus+
 ##### SEPTIEMBRE DEL 2023-2024, ZAGREB
@@ -21,14 +21,14 @@ Estudiante de 4º de Ingeniería Robótica del Software en búsqueda de una opor
 ### Universidad Rey Juan Carlos, Ingeniería de Robótica Software
 ##### SEPTIEMBRE DEL 2020-ACTUALIDAD, MADRID
 
-### Aptitudes
+## Aptitudes
 
 * Entrega y dedicación
 * Motivación y ganas de trabajar
 * Organizada y responsable
 * Trabajo en equipo
 
-### Idiomas
+## Idiomas
 
 Español: idioma nativo
 
