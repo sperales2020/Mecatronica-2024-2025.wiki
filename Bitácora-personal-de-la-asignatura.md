@@ -24,6 +24,8 @@ Para hacer commits es muy sencillo, solo debemos pinchar en el icono de la parte
 
 Finalmente le damos al botón superior del **check** y **sincronizamos** en la parte inferior izquierda con nuestro repositorio remoto.
 
+Así de fácil! 👌 
+
 > [!IMPORTANT]
 > No subas documentos con tus datos personales a Git porque los puede ver todo el mundo, y aunque lo borres se queda grabado en el historial.
 
