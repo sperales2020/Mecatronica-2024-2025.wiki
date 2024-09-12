@@ -1,13 +1,5 @@
-<div align="center">
+<div align="left">
 <img width=500px src=![mi_foto_recorte](https://github.com/user-attachments/assets/0523f0b9-b18a-484b-ad91-646869dd894a)" alt="explode"></a>
-</div>
-
-<h3 align="center"> Patrolling </h3>
-
-<div align="center">
-<img width=100px src="https://img.shields.io/badge/status-finished-brightgreen" alt="explode"></a>
-<img width=100px src="https://img.shields.io/badge/license-Apache-orange" alt="explode"></a>
-<img width=90px src="https://img.shields.io/badge/team-TayRos2-yellow" alt="explode"></a>
 </div>
 
 ## Perfil profesional
