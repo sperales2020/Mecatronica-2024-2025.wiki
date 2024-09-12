@@ -1,4 +1,4 @@
-# Bitácora de trabajo personal
+# Guía de la asignatura
 
 ## Índice
 * [Organización de mi Bitácora](#organización)
@@ -31,3 +31,6 @@ Finalmente le damos al botón superior del **check** y **sincronizamos** en la p
 Markdown es un lenguaje muy sencillo y hay varias páginas en internet que te enseñan lo básico para manejarte con este lenguaje.
 
 Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#lists) por si no sabes como poner algo en Markdown.
+
+> [!NOTE]
+> Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
