@@ -1,5 +1,5 @@
 <div align="left">
-<img width=500px src=![mi_foto_recorte](https://github.com/user-attachments/assets/0523f0b9-b18a-484b-ad91-646869dd894a)" alt="explode"></a>
+<img width=300px src="https://github.com/user-attachments/assets/0523f0b9-b18a-484b-ad91-646869dd894a" alt="explode"></a>
 </div>
 
 ## Perfil profesional
