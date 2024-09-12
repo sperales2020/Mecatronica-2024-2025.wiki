@@ -13,6 +13,7 @@
 </details>
 
 ## Miércoles 11 de septiembre
+<details>
 Hoy hemos aprendido las siguientes cosas:
 * Utilizar GitHub desde VSCode
 * Manejar Markdown para mejorar nuestra Wiki
@@ -34,3 +35,4 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 
 > [!NOTE]
 > Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
+</details>
