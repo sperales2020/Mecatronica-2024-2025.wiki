@@ -1,4 +1,5 @@
 # Diario
+👋 Bienvenido a mi bitácora
 
 ## Índice
 * [Organización de mi Bitácora](#organización)
