@@ -11,17 +11,17 @@ Estudiante de 4º de Ingeniería Robótica del Software en búsqueda de una opor
 ## Experiencia Laboral
 
 #### Profesora particular
-SEPTIEMBRE DEL 2019-ACTUALIDAD, MADRID
+> SEPTIEMBRE DEL 2019-ACTUALIDAD, MADRID
 * Enseñanza de matemáticas, lengua e inglés a alumnos de ESO y Bachillerato.
 * Aprendizaje didáctico y adaptado a las capacidades de cada alumno.
 
 ## Formación académica
 
 #### Erasmus+
-SEPTIEMBRE DEL 2023-2024, ZAGREB
+> SEPTIEMBRE DEL 2023-2024, ZAGREB
 
 #### Universidad Rey Juan Carlos, Ingeniería de Robótica Software
-SEPTIEMBRE DEL 2020-ACTUALIDAD, MADRID
+> SEPTIEMBRE DEL 2020-ACTUALIDAD, MADRID
 
 ## Aptitudes
 
