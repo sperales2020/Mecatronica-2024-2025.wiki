@@ -1,4 +1,4 @@
-# Guía de la asignatura
+# Diario
 
 ## Índice
 * [Organización de mi Bitácora](#organización)
