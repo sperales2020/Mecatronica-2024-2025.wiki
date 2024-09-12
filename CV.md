@@ -2,6 +2,8 @@
 <img width=300px src="https://github.com/user-attachments/assets/0523f0b9-b18a-484b-ad91-646869dd894a" alt="explode"></a>
 </div>
 
+Sofía Perales
+
 ## Perfil profesional
 
 Estudiante de 4º de Ingeniería Robótica del Software en búsqueda de una oportunidad laboral en el mundo de la robótica y la ingeniería. Con interés por poner en práctica los conocimientos adquiridos en la carrera y seguir aprendiendo en un entorno de trabajo dinámico.
