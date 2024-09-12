@@ -1,8 +1,8 @@
 # Bitácora de trabajo personal
 
 ## Índice
-[Organización de mi Bitácora](#organización)
-[Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
+* [Organización de mi Bitácora](#organización)
+* [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
 
 ## Organización
 <details>
