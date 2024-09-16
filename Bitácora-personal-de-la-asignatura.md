@@ -1,6 +1,9 @@
 # Diario
 👋 Bienvenido a mi bitácora
 
+![imagen](https://github.com/user-attachments/assets/b4414298-94ab-4f0c-8bce-238f5ceff950)
+
+
 ## Índice
 * [Organización de mi Bitácora](#organización)
 * [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
