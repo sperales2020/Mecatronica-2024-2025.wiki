@@ -14,6 +14,7 @@
 </details>
 
 ## Miércoles 11 de septiembre
+
 Hoy hemos aprendido las siguientes cosas:
 * Utilizar GitHub desde VSCode
 * Manejar Markdown para mejorar nuestra Wiki
@@ -37,5 +38,3 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 
 > [!NOTE]
 > Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
-
-También comentar que en un documento escrito con Markdown se puede utilizar HTML, pero esto no ocurre al revés. Además, no se puede incluir una estructura de Markdown dentro de un texto en HTML, independientemente de la extensión del documento.
