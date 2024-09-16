@@ -2,7 +2,7 @@
 👋 Bienvenido a mi bitácora
 
 <div align="left">
-<img width=500px src="https://github.com/user-attachments/assets/b4414298-94ab-4f0c-8bce-238f5ceff950" alt="explode"></a>
+<img width=600px src="https://github.com/user-attachments/assets/b4414298-94ab-4f0c-8bce-238f5ceff950" alt="explode"></a>
 </div>
 
 ## Índice
