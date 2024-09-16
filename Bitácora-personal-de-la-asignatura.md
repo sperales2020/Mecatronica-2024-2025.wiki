@@ -4,6 +4,7 @@
 ## Índice
 * [Organización de mi Bitácora](#organización)
 * [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
+* [Lunes 16 de septiembre: Diseño 2D e Inkscape](#lunes-16-de-septiembre)
 
 ## Organización
 <details>
@@ -38,3 +39,6 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 
 > [!NOTE]
 > Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
+
+## Lunes 16 de septiembre
+
