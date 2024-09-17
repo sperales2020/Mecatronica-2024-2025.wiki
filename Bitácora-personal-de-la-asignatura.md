@@ -46,7 +46,7 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 
 #### Afianza lo aprendido
 
-- [ ] Crea tu CV y editalo utilizando lo aprendido con Markdown.
+- [x] Crea tu CV y edítalo utilizando lo aprendido con Markdown.
 
 
 ## Lunes 16 de septiembre
