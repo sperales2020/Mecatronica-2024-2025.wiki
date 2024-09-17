@@ -57,4 +57,4 @@ Hoy hemos aprendido lo siguiente:
 
 ### Probando los ejemplos de SVG, con VSCode y el navegador
 
-
+![Rectángulo azul](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/rectangulo-azul.svg)
