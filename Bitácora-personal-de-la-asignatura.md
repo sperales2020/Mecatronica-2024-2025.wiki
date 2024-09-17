@@ -55,6 +55,6 @@ Hoy hemos aprendido lo siguiente:
 * Definir gráficos vectoriales en 2D con el formato SVG
 * Hacer dibujos 2D con el programa Inkscape
 
-### Probando los ejemplos de SVG, con vscode y el navegador
+### Probando los ejemplos de SVG, con VSCode y el navegador
 
 
