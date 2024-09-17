@@ -66,3 +66,23 @@ Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes
 **Rectángulo redondeado naranja**
 
 ![Rectángulo redondeado](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/rectangulo-redondeado.svg)
+
+**Elipse verde**
+
+![Elipse verde](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/elipse-verde.svg)
+
+**Círculo rojo**
+
+![Círculo rojo](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/circulo-rojo.svg)
+
+**Triángulo amarillo**
+
+![Triángulo amarillo](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/triangulo-amarillo.svg)
+
+**Combinación líneas y texto**
+
+![Varias líneas](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/varias-lineas.svg)
+
+**Movimiento de una partícula**
+
+![Movimiento partícula](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/movimiento-particula.svg)
