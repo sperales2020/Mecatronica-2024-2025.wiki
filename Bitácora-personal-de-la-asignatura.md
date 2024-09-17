@@ -44,5 +44,17 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 > [!NOTE]
 > Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
 
+#### Afianza lo aprendido
+
+- [ ] Crea tu CV y editalo utilizando lo aprendido con Markdown.
+
+
 ## Lunes 16 de septiembre
+
+Hoy hemos aprendido lo siguiente:
+* Definir gráficos vectoriales en 2D con el formato SVG
+* Hacer dibujos 2D con el programa Inkscape
+
+### Probando los ejemplos de SVG, con vscode y el navegador
+
 
