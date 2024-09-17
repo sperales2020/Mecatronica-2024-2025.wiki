@@ -86,3 +86,7 @@ Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes
 **Movimiento de una partícula**
 
 ![Movimiento partícula](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/movimiento-particula.svg)
+
+### Probando hacer dibujos 2D con el programa Inkscape
+
+Después de instalar Inkscape he hecho pruebas con el programa y estos son algunos resultados.
