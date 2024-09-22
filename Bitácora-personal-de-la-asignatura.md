@@ -87,6 +87,33 @@ Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes
 
 ![Movimiento partícula](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/movimiento-particula.svg)
 
-### Probando hacer dibujos 2D con el programa Inkscape
+### Instalación y toma de contacto con el programa Inkscape
 
-Después de instalar Inkscape he hecho pruebas con el programa y estos son algunos resultados.
+Inkscape es un programa para hacer dibujos artísticos en 2D pero nos permite hacer algunas cosas técnicas también. Su formato nativo es el SVG. Para instalarlo pincha en este [enlace](https://inkscape.org/release/inkscape-1.4/?latest=1).
+
+Para ejecutarlo primero da permisos de ejecución al fichero AppImage. Luego navega hasta la carpeta donde esté el fichero y ejecútalo desde la terminal.
+```
+chmod +x <AppImage file>
+cd <AppImage dir>
+./<AppImage file>
+```
+
+Si te funciona, ya puedes empezar a manejarte con la aplicación. En mi caso, me salió el siguiente error cuando intenté ejecutar el programa:
+```
+dlopen(): error loading libfuse.so.2
+
+AppImages require FUSE to run. 
+You might still be able to extract the contents of this AppImage 
+if you run it with the --appimage-extract option. 
+See https://github.com/AppImage/AppImageKit/wiki/FUSE 
+for more information
+```
+
+Para resolverlo ejecuta los siguientes comandos en una terminal:
+```
+sudo apt install libfuse2
+./<AppImage file> --appimage-extract
+./squashfs-root/AppRun
+```
+
+¡Y ya lo tienes listo! Ahora solo tienes que familiarizarte con el programa y empezar a dibujar.
