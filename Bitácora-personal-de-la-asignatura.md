@@ -122,3 +122,7 @@ sudo apt install libfuse2
 ## Miércoles 18 de septiembre
 
 En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
+
+Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángulos:
+
+![Robot](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.svg)
