@@ -9,6 +9,7 @@
 * [Organización de mi Bitácora](#organización)
 * [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
 * [Lunes 16 de septiembre: Diseño 2D e Inkscape](#lunes-16-de-septiembre)
+* [Miércoles 18 de septiembre: Dibujando con Inkscape](#miércoles-18-de-septiembre)
 
 ## Organización
 <details>
@@ -53,7 +54,7 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 
 Hoy hemos aprendido lo siguiente:
 * Definir gráficos vectoriales en 2D con el formato SVG
-* Hacer dibujos 2D con el programa Inkscape
+* Instalación del programa Inkscape
 
 ### Probando los ejemplos de SVG, con VSCode y el navegador
 
@@ -117,3 +118,7 @@ sudo apt install libfuse2
 ```
 
 ¡Y ya lo tienes listo! Ahora solo tienes que familiarizarte con el programa y empezar a dibujar.
+
+## Miércoles 18 de septiembre
+
+En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
