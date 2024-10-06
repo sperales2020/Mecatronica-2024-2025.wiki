@@ -10,6 +10,10 @@
 * [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
 * [Lunes 16 de septiembre: Diseño 2D e Inkscape](#lunes-16-de-septiembre)
 * [Miércoles 18 de septiembre: Dibujando con Inkscape](#miércoles-18-de-septiembre)
+* [Lunes 23 de septiembre: Dibujando con Inkscape](#lunes-23-de-septiembre)
+* [Miércoles 25 de septiembre: Dibujando con Inkscape](#miércoles-25-de-septiembre)
+* [Lunes 30 de septiembre: ](#lunes-30-de-septiembre)
+* [Miércoles 2 de octubre: ](#miércoles-2-de-octubre)
 
 ## Organización
 <details>
