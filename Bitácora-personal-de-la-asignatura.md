@@ -146,4 +146,12 @@ Hemos seguido dibujando en Inkscape.
 
 ## Lunes 30 de septiembre
 
+Hoy hemos aprendido a hacer diseños en 3D con la herramienta FreeCAD.
+
 ## Miércoles 2 de octubre
+
+Hemos trabajado con Inkscape para aprender a hacer un croquis de nuestro proyecto y así visualizar la forma que tendría nuestro robot.
+
+Mi grupo y yo vamos a hacer una máquina expendedora y esta sería la forma que tendría una vez constrida:
+
+![Croquis proyecto](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/croquis-proyecto.svg)
