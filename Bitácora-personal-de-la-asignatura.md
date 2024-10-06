@@ -10,7 +10,7 @@
 * [Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki](#miércoles-11-de-septiembre)
 * [Lunes 16 de septiembre: Diseño 2D e Inkscape](#lunes-16-de-septiembre)
 * [Miércoles 18 de septiembre: Dibujando con Inkscape](#miércoles-18-de-septiembre)
-* [Lunes 23 de septiembre: Dibujando con Inkscape](#lunes-23-de-septiembre)
+* [Lunes 23 de septiembre: Técnicas de diseño 2D](#lunes-23-de-septiembre)
 * [Miércoles 25 de septiembre: Dibujando con Inkscape](#miércoles-25-de-septiembre)
 * [Lunes 30 de septiembre: FreeCAD](#lunes-30-de-septiembre)
 * [Miércoles 2 de octubre: Croquis](#miércoles-2-de-octubre)
@@ -133,7 +133,16 @@ Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángu
 
 ## Lunes 23 de septiembre
 
+Hemos aprendido diferentes técnicas de dibujo en 2D como:
+* Dibujo con precisión
+* Geometría constructiva
+* Calcado vectorial de imágenes
+
+Y lo hemos puesto en práctica utilizando el programa Inkscape.
+
 ## Miércoles 25 de septiembre
+
+Hemos seguido dibujando en Inkscape.
 
 ## Lunes 30 de septiembre
 
