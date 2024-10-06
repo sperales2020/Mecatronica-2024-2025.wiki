@@ -12,8 +12,8 @@
 * [Miércoles 18 de septiembre: Dibujando con Inkscape](#miércoles-18-de-septiembre)
 * [Lunes 23 de septiembre: Dibujando con Inkscape](#lunes-23-de-septiembre)
 * [Miércoles 25 de septiembre: Dibujando con Inkscape](#miércoles-25-de-septiembre)
-* [Lunes 30 de septiembre: ](#lunes-30-de-septiembre)
-* [Miércoles 2 de octubre: ](#miércoles-2-de-octubre)
+* [Lunes 30 de septiembre: FreeCAD](#lunes-30-de-septiembre)
+* [Miércoles 2 de octubre: Croquis](#miércoles-2-de-octubre)
 
 ## Organización
 <details>
@@ -130,3 +130,11 @@ En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
 Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángulos:
 
 ![Robot](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.svg)
+
+## Lunes 23 de septiembre
+
+## Miércoles 25 de septiembre
+
+## Lunes 30 de septiembre
+
+## Miércoles 2 de octubre
