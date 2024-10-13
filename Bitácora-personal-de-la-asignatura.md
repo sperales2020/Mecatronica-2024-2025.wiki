@@ -148,7 +148,7 @@ Hemos seguido dibujando en Inkscape.
 
 La siguiente obra se titula *Atardecer en Manhattan*, hecho por una servidora.
 
-![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer-nyc.svg)
+![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer-manhattan.svg)
 
 ## Lunes 30 de septiembre
 
