@@ -14,6 +14,8 @@
 * [Miércoles 25 de septiembre: Dibujando con Inkscape](#miércoles-25-de-septiembre)
 * [Lunes 30 de septiembre: FreeCAD](#lunes-30-de-septiembre)
 * [Miércoles 2 de octubre: Croquis](#miércoles-2-de-octubre)
+* [Lunes 7 de octubre: Dibujo 2D planos](#lunes-7-de-octubre)
+* [Miércoles 9 de octubre: Ensamblajes](#miércoles-9-de-octubre)
 
 ## Organización
 <details>
@@ -155,3 +157,11 @@ Hemos trabajado con Inkscape para aprender a hacer un croquis de nuestro proyect
 Mi grupo y yo vamos a hacer una máquina expendedora y esta sería la forma que tendría una vez constrida:
 
 ![Croquis proyecto](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/croquis-proyecto.svg)
+
+## Lunes 7 de octubre
+
+Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
+
+## Miércoles 9 de octubre
+
+Hemos aprendido a crear ensamblajes con FreeCAD.
