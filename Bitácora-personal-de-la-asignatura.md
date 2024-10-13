@@ -162,6 +162,8 @@ Mi grupo y yo vamos a hacer una máquina expendedora y esta sería la forma que 
 
 Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
 
+![Panos 2D Máquina Expendedora](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/planos2D-vending.svg)
+
 ## Miércoles 9 de octubre
 
 Hemos aprendido a crear ensamblajes con FreeCAD.
