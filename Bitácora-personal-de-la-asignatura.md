@@ -146,6 +146,10 @@ Y lo hemos puesto en práctica utilizando el programa Inkscape.
 
 Hemos seguido dibujando en Inkscape.
 
+La siguiente obra se titula *Atardecer en Manhattan*, hecho por una servidora.
+
+![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer-nyc.svg)
+
 ## Lunes 30 de septiembre
 
 Hoy hemos aprendido a hacer diseños en 3D con la herramienta FreeCAD.
