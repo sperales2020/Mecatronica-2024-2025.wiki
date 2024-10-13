@@ -171,3 +171,5 @@ Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
 ## Miércoles 9 de octubre
 
 Hemos aprendido a crear ensamblajes con FreeCAD.
+
+:construction: En proceso!
