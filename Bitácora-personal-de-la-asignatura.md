@@ -16,6 +16,8 @@
 * [Miércoles 2 de octubre: Croquis](#miércoles-2-de-octubre)
 * [Lunes 7 de octubre: Dibujo 2D planos](#lunes-7-de-octubre)
 * [Miércoles 9 de octubre: Ensamblajes](#miércoles-9-de-octubre)
+* [Lunes 14 de octubre: Garras mecánicas simples](#lunes-14-de-octubre)
+* [Miércoles 16 de octubre: Ensamblajes](#miércoles-16-de-octubre)
 
 ## Organización
 <details>
@@ -173,3 +175,13 @@ Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
 Hemos aprendido a crear ensamblajes con FreeCAD.
 
 :construction: En proceso!
+
+## Lunes 14 de octubre
+
+Estamos trabajando con garras mecánicas simples en FreeCAD.
+
+:construction: En proceso!
+
+## Miércoles 16 de octubre
+
+Hoy hemos visto cómo hacer que nuestras garras mecánicas sean simétricas.
