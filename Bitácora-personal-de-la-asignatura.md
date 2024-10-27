@@ -18,6 +18,8 @@
 * [Miércoles 9 de octubre: Ensamblajes](#miércoles-9-de-octubre)
 * [Lunes 14 de octubre: Garras mecánicas simples](#lunes-14-de-octubre)
 * [Miércoles 16 de octubre: Ensamblajes](#miércoles-16-de-octubre)
+* [Lunes 21 de octubre: Garras paralelas](#lunes-21-de-octubre)
+* [Miércoles 23 de octubre: PCB (Placas de Circuito Impreso)](#miércoles-23-de-octubre)
 
 ## Organización
 <details>
@@ -185,3 +187,15 @@ Estamos trabajando con garras mecánicas simples en FreeCAD.
 ## Miércoles 16 de octubre
 
 Hoy hemos visto cómo hacer que nuestras garras mecánicas sean simétricas.
+
+## Lunes 21 de octubre
+
+Hemos aprendido como hacer que nuestras garras sean paralelas en FreeCAD.
+
+## Miércoles 23 de octubre
+
+Hemos aprendido a hacer nuestras placas de circuitos para montar la electrónica de nuestro proyecto. Es muy importante la selección del voltaje de lla fuente de alimentación para que nuestros sensores puedan funcionar directamente y no nos los carguemos.
+
+Para diseñar nuestro primer modelo, hemos empezado por descargarnos la aplicación Kicad. Debemos descargar APPimage antes de arrancar la aplicación. Una vez lo tengamos podemos empezar a diseñar.
+
+:construction: En proceso!
