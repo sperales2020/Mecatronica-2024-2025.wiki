@@ -19,7 +19,7 @@
 * [Lunes 14 de octubre: Garras mecánicas simples](#lunes-14-de-octubre)
 * [Miércoles 16 de octubre: Ensamblajes](#miércoles-16-de-octubre)
 * [Lunes 21 de octubre: Garras paralelas](#lunes-21-de-octubre)
-* [Miércoles 23 de octubre: PCB (Placas de Circuito Impreso)](#miércoles-23-de-octubre)
+* [Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)](#miércoles-23-de-octubre)
 
 ## Organización
 <details>
