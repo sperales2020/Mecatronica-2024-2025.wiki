@@ -158,6 +158,12 @@ La siguiente obra se titula *Atardecer en Manhattan*, hecho por una servidora.
 
 Hoy hemos aprendido a hacer diseños en 3D con la herramienta FreeCAD.
 
+Hemos hecho una primera toma de contacto para entender como funciona la aplicación.
+
+Yo he hecho una pieza de lego:
+
+![Pieza lego](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/freecad/pieza_lego.png)
+
 ## Miércoles 2 de octubre
 
 Hemos trabajado con Inkscape para aprender a hacer un croquis de nuestro proyecto y así visualizar la forma que tendría nuestro robot.
@@ -176,7 +182,9 @@ Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
 
 Hemos aprendido a crear ensamblajes con FreeCAD.
 
-:construction: En proceso!
+El primer ejemplo que hemos heho es una mesa del Ikea:
+
+![Mesa ikea](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/freecad/mesa_ikea.png)
 
 ## Lunes 14 de octubre
 
