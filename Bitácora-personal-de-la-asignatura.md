@@ -172,7 +172,7 @@ Hemos trabajado con Inkscape para aprender a hacer un croquis de nuestro proyect
 
 Mi grupo y yo vamos a hacer una máquina expendedora y esta sería la forma que tendría una vez constrida:
 
-![Croquis proyecto](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/croquis-proyecto.svg)
+
 
 ## Lunes 7 de octubre
 
