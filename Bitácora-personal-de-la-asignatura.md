@@ -192,7 +192,11 @@ El primer ejemplo que hemos heho es una mesa del Ikea:
 
 Estamos trabajando con garras mecánicas simples en FreeCAD.
 
-:construction: En proceso!
+Primero debemos crear nuestro diseño de garra 2D en Inkscape. Para ello podemos calcar una imagen o construir nuestra garra utilizando círculos y cuadrados y luego calcar el borde de estos. Yo he optado por la segunda opción como se puede ver en la siguiente imagen:
+
+![Garra mecánica](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/garra_mecanica.svg)
+
+Y luego ya podemos importarlo en FreeCAD y partir de esta base para crear nuestra garra mecánica simple.
 
 ## Miércoles 16 de octubre
 
