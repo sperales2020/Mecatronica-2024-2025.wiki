@@ -146,7 +146,7 @@ Hemos aprendido diferentes técnicas de dibujo en 2D como:
 
 Y lo hemos puesto en práctica utilizando el programa Inkscape:
 
-![Esquema garra](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema-garra.svg)
+![Esquema garra](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.svg)
 
 ## Miércoles 25 de septiembre
 
