@@ -20,6 +20,8 @@
 * [Miércoles 16 de octubre: Ensamblajes](#miércoles-16-de-octubre)
 * [Lunes 21 de octubre: Garras paralelas](#lunes-21-de-octubre)
 * [Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)](#miércoles-23-de-octubre)
+* [Lunes 28 de octubre: Tutorial de Kicad](#lunes-28-de-octubre)
+* [Miércoles 30 de octubre: Diseño digital. FPGAs Libres](#miércoles-30-de-octubre)
 
 ## Organización
 <details>
@@ -208,8 +210,14 @@ Hemos aprendido como hacer que nuestras garras sean paralelas en FreeCAD.
 
 ## Miércoles 23 de octubre
 
-Hemos aprendido a hacer nuestras placas de circuitos para montar la electrónica de nuestro proyecto. Es muy importante la selección del voltaje de lla fuente de alimentación para que nuestros sensores puedan funcionar directamente y no nos los carguemos.
+Para diseñar nuestro primer modelode PCB, hemos empezado por descargarnos la aplicación Kicad. Debemos descargar APPimage antes de arrancar la aplicación. Una vez lo tengamos podemos empezar a diseñar.
 
-Para diseñar nuestro primer modelo, hemos empezado por descargarnos la aplicación Kicad. Debemos descargar APPimage antes de arrancar la aplicación. Una vez lo tengamos podemos empezar a diseñar.
+## Lunes 28 de octubre
 
-:construction: En proceso!
+Hoy hemos aprendido a hacer nuestras placas de circuitos para montar la electrónica de nuestro proyecto con la herramienta Kicad, que instalamos la anterior sesión.
+
+Este sería el diseño de la PCB de nuestro proyecto:
+
+:construction: 
+
+## Miércoles 30 de octubre
