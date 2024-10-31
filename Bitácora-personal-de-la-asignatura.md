@@ -218,6 +218,6 @@ Hoy hemos aprendido a hacer nuestras placas de circuitos para montar la electró
 
 Este sería el diseño de la PCB de nuestro proyecto:
 
-:construction: 
+:construction: En proceso
 
 ## Miércoles 30 de octubre
