@@ -222,4 +222,8 @@ Este es un ejemplo con LEDs:
 
 ## Miércoles 30 de octubre
 
-:construction: En proceso
+Hemos aprendido una nueva aplicación llamada Icestudio, que sirve para dibujar nuestros circuitos y sintetizarlos en la FPGA de forma clara.
+
+Podemos trabajar desde los laboratorios con esta herramienta.
+
+Y hemos comprobado que los tests pasan.
