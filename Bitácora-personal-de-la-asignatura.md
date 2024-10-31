@@ -221,3 +221,5 @@ Este es un ejemplo con LEDs:
 ![Meca LEDs](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/PCBs/meca_leds.png)
 
 ## Miércoles 30 de octubre
+
+:construction: En proceso
