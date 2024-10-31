@@ -216,8 +216,8 @@ Para diseñar nuestro primer modelode PCB, hemos empezado por descargarnos la ap
 
 Hoy hemos aprendido a hacer nuestras placas de circuitos para montar la electrónica de nuestro proyecto con la herramienta Kicad, que instalamos la anterior sesión.
 
-Este sería el diseño de la PCB de nuestro proyecto:
+Este es un ejemplo con LEDs:
 
-:construction: En proceso
+![Meca LEDs](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/PCBs/meca_leds.png)
 
 ## Miércoles 30 de octubre
