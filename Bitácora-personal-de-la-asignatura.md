@@ -22,6 +22,7 @@
 * [Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)](#miércoles-23-de-octubre)
 * [Lunes 28 de octubre: Tutorial de Kicad](#lunes-28-de-octubre)
 * [Miércoles 30 de octubre: Diseño digital. FPGAs Libres](#miércoles-30-de-octubre)
+* [Lunes 4 de noviembre: Diseño digital II](#lunes-4-de-noviembre)
 
 ## Organización
 <details>
@@ -227,3 +228,7 @@ Hemos aprendido una nueva aplicación llamada Icestudio, que sirve para dibujar 
 Podemos trabajar desde los laboratorios con esta herramienta.
 
 Y hemos comprobado que los tests pasan.
+
+## Lunes 4 de noviembre
+
+Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender diferentes leds con la FPGA.
