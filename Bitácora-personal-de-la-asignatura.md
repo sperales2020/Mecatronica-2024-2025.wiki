@@ -23,6 +23,8 @@
 * [Lunes 28 de octubre: Tutorial de Kicad](#lunes-28-de-octubre)
 * [Miércoles 30 de octubre: Diseño digital. FPGAs Libres](#miércoles-30-de-octubre)
 * [Lunes 4 de noviembre: Diseño digital II](#lunes-4-de-noviembre)
+* [Miércoles 6 de noviembre: Diseño digital III](#miércoles-6-de-noviembre)
+* [Lunes 11 de noviembre: Diseño digital IV](#lunes-11-de-noviembre)
 
 ## Organización
 <details>
@@ -232,3 +234,11 @@ Y hemos comprobado que los tests pasan.
 ## Lunes 4 de noviembre
 
 Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender diferentes leds con la FPGA.
+
+## Miércoles 6 de noviembre
+
+:construction: ¡En proceso!
+
+## Lunes 11 de noviembre
+
+:construction: ¡En proceso!
