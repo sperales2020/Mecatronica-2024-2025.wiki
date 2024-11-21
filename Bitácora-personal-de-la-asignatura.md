@@ -236,6 +236,14 @@ Y hemos comprobado que los tests pasan.
 
 Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender diferentes leds con la FPGA.
 
+El fichero '01. One LED.ice' se corresponde con el encendido de un LED:
+
+![Ejemplo1](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo1.png)
+
+El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
+
+![Ejemplo2](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo2.png)
+
 ## Miércoles 6 de noviembre
 
 :construction: ¡En proceso!
