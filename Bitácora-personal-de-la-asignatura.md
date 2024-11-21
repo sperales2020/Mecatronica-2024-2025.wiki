@@ -141,7 +141,7 @@ En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
 
 Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángulos:
 
-![Robot](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.svg)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.svg" width="1000" height="1000">
 
 ## Lunes 23 de septiembre
 
@@ -152,7 +152,7 @@ Hemos aprendido diferentes técnicas de dibujo en 2D como:
 
 Y lo hemos puesto en práctica utilizando el programa Inkscape:
 
-![Esquema garra](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.svg)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png" width="5000" height="5000">
 
 ## Miércoles 25 de septiembre
 
@@ -184,7 +184,7 @@ Mi grupo y yo vamos a hacer una máquina expendedora y así sería una vez const
 
 Hoy hemos estado trabajando en los planos 2D de nuestro proyecto.
 
-![Panos 2D Máquina Expendedora](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/planos2D-vending.svg)
+![Planos 2D Máquina Expendedora](https://github.com/user-attachments/assets/e582053d-e3d8-4741-888e-e79ffa033983)
 
 ## Miércoles 9 de octubre
 
@@ -200,7 +200,7 @@ Estamos trabajando con garras mecánicas simples en FreeCAD.
 
 Primero debemos crear nuestro diseño de garra 2D en Inkscape. Para ello podemos calcar una imagen o construir nuestra garra utilizando círculos y cuadrados y luego calcar el borde de estos. Yo he optado por la segunda opción como se puede ver en la siguiente imagen:
 
-![Garra mecánica](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/garra_mecanica.svg)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/garra_mecanica.svg" width="1000" height="1000">
 
 Y luego ya podemos importarlo en FreeCAD y partir de esta base para crear nuestra garra mecánica simple.
 
