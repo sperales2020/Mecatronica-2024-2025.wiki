@@ -152,7 +152,7 @@ Hemos aprendido diferentes técnicas de dibujo en 2D como:
 
 Y lo hemos puesto en práctica utilizando el programa Inkscape:
 
-<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png" width="5000" height="5000">
+![Garra mecánica](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png)
 
 ## Miércoles 25 de septiembre
 
@@ -160,7 +160,7 @@ Hemos seguido dibujando en Inkscape.
 
 La siguiente obra se titula *Atardecer en Manhattan*, hecho por una servidora.
 
-![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer-manhattan.svg)
+![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer.png)
 
 ## Lunes 30 de septiembre
 
