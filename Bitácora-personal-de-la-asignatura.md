@@ -25,6 +25,7 @@
 * [Lunes 4 de noviembre: Diseño digital II](#lunes-4-de-noviembre)
 * [Miércoles 6 de noviembre: Diseño digital III](#miércoles-6-de-noviembre)
 * [Lunes 11 de noviembre: Diseño digital IV](#lunes-11-de-noviembre)
+* [Miércoles 17 de noviembre: Procesadores en FPGA: RISC V](#miércoles-17-de-noviembre)
 
 ## Organización
 <details>
@@ -240,5 +241,9 @@ Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender difere
 :construction: ¡En proceso!
 
 ## Lunes 11 de noviembre
+
+:construction: ¡En proceso!
+
+## Miércoles 17 de noviembre
 
 :construction: ¡En proceso!
