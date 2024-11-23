@@ -6,6 +6,16 @@ Esta aplicación es muy útil para diseñar prototipos de proyectos y definir la
 
 # Instalación y toma de contacto con FreeCAD
 
+Lo primero que debes hacer es actualizar el sistema:
+```
+sudo apt update
+```
+
+Después, instala FreeCAD:
+```
+sudo apt install freecad
+```
+
 
 
 ## Primeros diseños
