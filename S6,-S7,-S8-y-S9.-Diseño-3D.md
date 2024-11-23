@@ -16,7 +16,7 @@ Después, instala FreeCAD:
 sudo apt install freecad
 ```
 
-
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/freecad/freecad.png" width="850" height="550">
 
 ## Primeros diseños
 
