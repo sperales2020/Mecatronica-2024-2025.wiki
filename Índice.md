@@ -1,3 +1,4 @@
+Durante las sesiones hemos aprendido lo siguiente:
 * Organización de mi Bitácora
 * Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki
 * Lunes 16 de septiembre: Diseño 2D e Inkscape
