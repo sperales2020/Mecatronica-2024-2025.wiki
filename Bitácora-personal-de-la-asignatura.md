@@ -141,7 +141,7 @@ En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
 
 Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángulos:
 
-<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.svg" width="1000" height="1000">
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.png" width="450" height="600">
 
 ## Lunes 23 de septiembre
 
@@ -152,7 +152,7 @@ Hemos aprendido diferentes técnicas de dibujo en 2D como:
 
 Y lo hemos puesto en práctica utilizando el programa Inkscape:
 
-![Garra mecánica](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png" width="700" height="500">
 
 ## Miércoles 25 de septiembre
 
@@ -222,7 +222,7 @@ Hoy hemos aprendido a hacer nuestras placas de circuitos para montar la electró
 
 Este es un ejemplo con LEDs:
 
-![Meca LEDs](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/PCBs/meca_leds.png)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/PCBs/meca_leds.png" width="700" height="400">
 
 ## Miércoles 30 de octubre
 
@@ -238,11 +238,11 @@ Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender difere
 
 El fichero '01. One LED.ice' se corresponde con el encendido de un LED:
 
-![Ejemplo1](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo1.png)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo1.png" width="800" height="600">
 
 El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
 
-![Ejemplo2](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo2.png)
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo2.png" width="800" height="600">
 
 ## Miércoles 6 de noviembre
 
