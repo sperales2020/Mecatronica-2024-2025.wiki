@@ -2,7 +2,7 @@
 
 En las siguientes sesiones trabajaremos con un nuevo programa llamado Inkscape, que sirve para hacer diseños 2D. Aprenderemos a definir gráficos vectoriales en 2D con el formato SVG.
 
-# Probando los ejemplos de SVG, con VSCode y el navegador
+## Probando los ejemplos de SVG, con VSCode y el navegador
 
 Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes encontrar en la carpeta de *resources/figures* de este repo.
 
@@ -34,7 +34,7 @@ Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes
 
 ![Movimiento partícula](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/movimiento-particula.svg)
 
-# Instalación y toma de contacto con Inkscape
+# Instalación de Inkscape
 
 Inkscape es un programa para hacer dibujos artísticos en 2D pero nos permite hacer algunas cosas técnicas también. Su formato nativo es el SVG. Para instalarlo pincha en este [enlace](https://inkscape.org/release/inkscape-1.4/?latest=1).
 
@@ -67,7 +67,7 @@ sudo apt install libfuse2
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/inkscape.png" width="800" height="500">
 
-## Ejemplos de dibujos
+# Tutorial de Inkscape
 
 En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
 
