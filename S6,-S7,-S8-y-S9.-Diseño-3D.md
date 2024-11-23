@@ -24,7 +24,7 @@ En primer lugar, mi grupo y yo hicimos un primer modelo 2D de la máquina expend
 
 Más adelante, lo pasamos a FreeCAD para convertirlo a 3D y, a continuación, definimos las cotas.
 
-Todo el procedimiento se puede observar en nuestro repositorio del proyecto.
+Todo el procedimiento se puede observar en la wiki de nuestro repositorio ![Mecatronica-Proyecto](https://github.com/Elisajmj/Mecatronica-Proyecto/wiki).
 
 # Ensamblajes
 
