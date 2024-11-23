@@ -12,7 +12,7 @@
 * Miércoles 16 de octubre: Ensamblajes
 * Lunes 21 de octubre: Garras paralelas
 * Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)
-* Lunes 28 de octubre: Tutorial de Kicad](#lunes-28-de-octubre)
+* Lunes 28 de octubre: Tutorial de Kicad
 * Miércoles 30 de octubre: Diseño digital. FPGAs Libres
 * Lunes 4 de noviembre: Diseño digital II
 * Miércoles 6 de noviembre: Diseño digital III
