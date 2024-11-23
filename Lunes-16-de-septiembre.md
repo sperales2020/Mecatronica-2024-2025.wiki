@@ -1,4 +1,4 @@
-# Lunes 16 de septiembre
+# Diseño 2D e Inkscape
 
 Hoy hemos aprendido lo siguiente:
 * Definir gráficos vectoriales en 2D con el formato SVG
