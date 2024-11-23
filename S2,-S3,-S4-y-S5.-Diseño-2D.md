@@ -67,7 +67,7 @@ sudo apt install libfuse2
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/inkscape.png" width="800" height="500">
 
-## Ejemplos
+## Primeros diseños
 
 En esta clase hemos estado practicando hacer dibujos 2D con Inkscape.
 
