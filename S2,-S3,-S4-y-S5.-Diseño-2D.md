@@ -73,9 +73,13 @@ Uno de los ejemplos que hemos trabajado en clase es un robot hecho con rectángu
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/robot.png" width="450" height="600">
 
+Podemos jugar con el color, el contorno, el tamaño y la posición, entre otros.
+
 La siguiente obra se titula *Atardecer en Manhattan*:
 
 ![Atardecer en Manhattan](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/atardecer.png)
+
+Este diseño lo he hecho con bloques y formas definidas por defecto en la aplicación.
 
 # Técnicas de diseño 2D
 
@@ -84,6 +88,11 @@ Existen diferentes técnicas de dibujo en 2D como:
 * Geometría constructiva
 * Calcado vectorial de imágenes
 
-Y lo hemos puesto en práctica:
+A continuación, se puede ver una imagen de una garra o pinza que está inspirada en los dedos pulgar e índice de una mano.
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/svg-files/esquema_garra.png" width="700" height="500">
+
+Podemos observar que las articulaciones están hechas con circunferencias que he unido con rectángulos y líneas.
+
+Para realizar el calcado de cualquier imagen, debemos importarla en el programa y trazar líneas rectas y curvas por el contorno de la imagen.
+
