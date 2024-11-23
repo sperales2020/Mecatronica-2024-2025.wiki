@@ -38,6 +38,8 @@ Todo el procedimiento se puede observar en la wiki de nuestro repositorio [Mecat
 
 # Ensamblajes
 
-El primer ejemplo que hemos heho es una mesa de Ikea:
+Para crear ensamblajes entre las piezas que hemos diseñado, debemos selecionarlas y juntarlas utilizando restricciones para encajar unas con otras.
 
-![Mesa ikea](https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/freecad/mesa_ikea.png)
+En la siguiente imagen se puede ver un mástil neumático:
+
+<img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/freecad/mastil.png" width="850" height="550">
