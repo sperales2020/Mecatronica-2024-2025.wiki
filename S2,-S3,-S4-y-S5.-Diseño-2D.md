@@ -2,6 +2,10 @@
 
 En las siguientes sesiones trabajaremos con un nuevo programa llamado Inkscape, que sirve para hacer diseños 2D. Aprenderemos a definir gráficos vectoriales en 2D con el formato SVG.
 
+<img src="https://github.com/user-attachments/assets/d47d34ab-f2a6-4eee-8536-9425f5f161bf" width="750" height="600">
+
+![imagen](https://github.com/user-attachments/assets/d47d34ab-f2a6-4eee-8536-9425f5f161bf)
+
 ## Probando los ejemplos de SVG, con VSCode y el navegador
 
 Estos son algunos ejemplos de figuras 2D hechas con SVG. Los ficheros los puedes encontrar en la carpeta de *resources/figures* de este repo.
