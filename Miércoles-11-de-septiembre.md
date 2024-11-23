@@ -1,4 +1,4 @@
-# Miércoles 11 de septiembre
+# GitHub-VSCode y Markdown-GitHub Wiki
 
 Hoy hemos aprendido las siguientes cosas:
 * Utilizar GitHub desde VSCode
