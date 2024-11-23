@@ -4,6 +4,8 @@ En las siguientes sesiones aprenderemos a hacer diseños en 3D con la herramient
 
 Esta aplicación es muy útil para diseñar prototipos de proyectos y definir las cotas de cada pieza. De esta manera, definiremos las piezas de forma fiable y podremos comprobar que encajan unas con otras.
 
+![imagen](https://github.com/user-attachments/assets/3c8b2907-5c0c-4780-9f9c-e32272540beb)
+
 # Instalación de FreeCAD
 
 Lo primero que debes hacer es actualizar el sistema:
