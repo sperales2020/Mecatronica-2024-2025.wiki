@@ -8,7 +8,7 @@ Durante las sesiones hemos aprendido lo siguiente:
 * S7. Croquis (X-2/10)
 * S8. Dibujo 2D planos (L-7/10)
 * S9. Ensamblajes (X-9/10)
-* S10. Garras mecánicas simples (L-14/10)
+* S10. [Garras mecánicas simples](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/S10,-S11-y-S12.-Dise%C3%B1o-de-estructuras-mec%C3%A1nicas) (L-14/10)
 * S11. Garras simétricas (X-16/10)
 * S12. Garras paralelas (L-21/10)
 * S13. PCBs, Placas de Circuito Impreso (X-23/10)
