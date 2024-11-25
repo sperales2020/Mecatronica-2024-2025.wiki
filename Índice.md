@@ -14,7 +14,7 @@ Durante las sesiones hemos aprendido lo siguiente:
 * S13. Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)
 * S14. Lunes 28 de octubre: Tutorial de Kicad
 * S15. Miércoles 30 de octubre: Diseño digital. FPGAs Libres
-* S16. Lunes 4 de noviembre: Diseño digital II
-* S17. Miércoles 6 de noviembre: Diseño digital III
-* S18. Lunes 11 de noviembre: Diseño digital IV
+* S16. Lunes 4 de noviembre: Diseño digital II. Domadores de bits
+* S17. Miércoles 6 de noviembre: Diseño digital III. Señales y tiempo
+* S18. Lunes 11 de noviembre: Diseño digital IV. Control digital de motores
 * S19. Miércoles 17 de noviembre: Procesadores en FPGA: RISC V
