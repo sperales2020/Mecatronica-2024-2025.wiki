@@ -1,9 +1,9 @@
 Durante las sesiones hemos aprendido lo siguiente:
 * S1. [GitHub-VSCode y Markdown-GitHub Wiki](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Tutorial-de-GitHub) (X-11/09)
-* S2. Diseño 2D Inkscape (L-16/09)
-* S3. Dibujando con Inkscape (X-18/09)
-* S4. Técnicas de diseño 2D (L-23/09)
-* S5. Dibujando con Inkscape (X-25/09)
+* S2. [Diseño 2D Inkscape](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Dise%C3%B1o-2D) (L-16/09)
+* S3. [Dibujando con Inkscape](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Dise%C3%B1o-2D) (X-18/09)
+* S4. [Técnicas de diseño 2D](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Dise%C3%B1o-2D) (L-23/09)
+* S5. [Dibujando con Inkscape](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Dise%C3%B1o-2D) (X-25/09)
 * S6. Diseño 3D FreeCAD (L-30/09)
 * S7. Croquis (X-2/10)
 * S8. Dibujo 2D planos (L-7/10)
