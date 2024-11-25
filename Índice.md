@@ -1,10 +1,10 @@
 Durante las sesiones hemos aprendido lo siguiente:
-* S1. Miércoles 11 de septiembre: GitHub-VSCode y Markdown-GitHub Wiki
-* S2. Lunes 16 de septiembre: Diseño 2D e Inkscape
-* S3. Miércoles 18 de septiembre: Dibujando con Inkscape
-* S4. Lunes 23 de septiembre: Técnicas de diseño 2D
-* S5. Miércoles 25 de septiembre: Dibujando con Inkscape
-* S6. Lunes 30 de septiembre: FreeCAD
+* S1. GitHub-VSCode y Markdown-GitHub Wiki (X-11/09)
+* S2. Diseño 2D Inkscape (L-16/09)
+* S3. Dibujando con Inkscape (X-18/09)
+* S4. Técnicas de diseño 2D (lunes 23 de septiembre)
+* S5. Dibujando con Inkscape (miércoles 25 de septiembre)
+* S6. Diseño 3D FreeCAD (lunes 30 de septiembre)
 * S7. Miércoles 2 de octubre: Croquis
 * S8. Lunes 7 de octubre: Dibujo 2D planos
 * S9. Miércoles 9 de octubre: Ensamblajes
