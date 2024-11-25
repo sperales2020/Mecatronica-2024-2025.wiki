@@ -1,5 +1,5 @@
 Durante las sesiones hemos aprendido lo siguiente:
-* S1. GitHub-VSCode y Markdown-GitHub Wiki (X-11/09)
+* S1. [GitHub-VSCode y Markdown-GitHub Wiki](https://github.com/sperales2020/Mecatronica-2024-2025/wiki/Tutorial-de-GitHub) (X-11/09)
 * S2. Diseño 2D Inkscape (L-16/09)
 * S3. Dibujando con Inkscape (X-18/09)
 * S4. Técnicas de diseño 2D (L-23/09)
