@@ -9,7 +9,7 @@ Durante las sesiones hemos aprendido lo siguiente:
 * S8. Lunes 7 de octubre: Dibujo 2D planos
 * S9. Miércoles 9 de octubre: Ensamblajes
 * S10. Lunes 14 de octubre: Garras mecánicas simples
-* S11. Miércoles 16 de octubre: Ensamblajes
+* S11. Miércoles 16 de octubre: Garras simétricas
 * S12. Lunes 21 de octubre: Garras paralelas
 * S13. Miércoles 23 de octubre: PCBs (Placas de Circuito Impreso)
 * S14. Lunes 28 de octubre: Tutorial de Kicad
