@@ -25,7 +25,7 @@ chmod +x icestudio-<version>-x86_64.AppImage
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/icestudio.png" width="800" height="600">
 
-# FPGAs libres
+# Domadores de bits
 
 Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender diferentes leds con la FPGA.
 
@@ -36,10 +36,6 @@ El fichero '01. One LED.ice' se corresponde con el encendido de un LED:
 El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo2.png" width="800" height="600">
-
-# Domadores de bits
-
-:construction: En proceso!
 
 # Señales y tiempo
 
