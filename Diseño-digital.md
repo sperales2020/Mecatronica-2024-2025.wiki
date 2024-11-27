@@ -70,6 +70,23 @@ Las principales diferencias son las siguientes:
 > [!NOTE]
 > No es necesario disponer de un analizador lógico externo para medir nuestro contador, podemos crear nuestro propio sistema de medición con un LEDoscopio.
 
+## Generador de frecuencia
+
+> [!IMPORTANT]
+> Para controlar nuestros necesitamos componentes que nos permitan obtener una señal digital de una frecuencia determinada. Para ello, implementamos generadores de frecuencia.
+
+Un ejemplo de uso común es la emisión de un tono de audio, como por ejemplo la nota DO.
+
+Los pasos a seguir para conseguir esto son los siguientes:
+1. Determinar la frecuencia de la nota DO.
+2. Calcular el divisor.
+3. Ajustar el divisor.
+4. Configurar el Biestable T.
+5. Emitir la señal.
+
+El esquema en Icestudio tendrá la siguiente forma:
+![Captura desde 2024-11-27 12-04-30](https://github.com/user-attachments/assets/441e2759-7540-400c-acfa-6e37b4553491)
+
 # Control digital de motores
 
 :construction: En proceso!
