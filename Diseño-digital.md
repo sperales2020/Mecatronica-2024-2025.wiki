@@ -81,7 +81,7 @@ Los pasos a seguir para conseguir esto son los siguientes:
 1. Determinar la frecuencia de la nota DO.
 2. Calcular el divisor.
 3. Ajustar el divisor.
-4. Configurar el Biestable T.
+4. Configurar el Biestable T (divisor de frecuencia).
 5. Emitir la señal.
 
 El esquema en Icestudio tendrá la siguiente forma:
