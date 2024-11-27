@@ -47,7 +47,9 @@ cd <AppImage dir>
 ./<AppImage file>
 ```
 
-Si te funciona, ya puedes empezar a manejarte con la aplicación. En mi caso, me salió el siguiente error cuando intenté ejecutar el programa:
+Si te funciona, ya puedes empezar a manejarte con la aplicación.
+
+En mi caso, me salió el siguiente error cuando intenté ejecutar el programa:
 ```
 dlopen(): error loading libfuse.so.2
 
