@@ -89,8 +89,20 @@ El esquema en Icestudio tendrá la siguiente forma:
 
 # Control digital de motores
 
-:construction: En proceso!
+Para controlar servomotores utilizaremos un generador de señal PWM.
+
+Debemos tener en cuenta que el ancho del pulso es controlado por la posición que toma el servo. Para controlar servos a X posiciones, donde X es un número natural, utilizamos una cadena de multiplexores para seleccionar las X posiciones.
+
+Esto que acabo de comentar podemos verlo en la siguiente imagen:
+![Captura desde 2024-11-27 12-19-17](https://github.com/user-attachments/assets/fc90d90d-7e04-43ed-88ba-62aa797aefc4)
 
 # Procesadores en FPGA
 
-:construction: En proceso!
+Para crear nuestros propios periféricos podemos meter un programa en lenguaje ensamblador, RICS-V, en una FPGA.
+
+## RISC-V
+
+RISC-V es una arquitectura de conjunto de instrucciones (ISA) de hardware libre basado en un diseño de tipo RISC (conjunto de instrucciones reducido).
+
+![imagen](https://github.com/user-attachments/assets/f7275f87-6817-4e42-bfa0-ab8b5d7b35b9)
+
