@@ -39,7 +39,7 @@ El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
 
 # Señales y tiempo
 
-Antes de ponernos a probar con icestudio, debemos tener claro los siguientes conceptos.
+Hemos visto que existen diferentes formas de medir el tiempo dentro de un circuito. He hecho un resumen de las más importantes.
 
 ## Reloj del sistema
 
@@ -51,7 +51,24 @@ Y un pulso es el tiempo que una señal está activa en un tiempo.
 
 ## Contadores
 
+Los contadores son una variable que se incrementa después de que ocurra un evento.
 
+![Captura desde 2024-11-27 11-24-03](https://github.com/user-attachments/assets/c4881d80-4eef-46ab-98fc-55c5b3320263)
+
+Existen distintos tipos de contadores:
+* Contador de módulo M
+* Contador del sistema
+
+Las principales diferencias son las siguientes:
+
+| Características | Contador de Módulo M | Contador del sistema |
+|-------|------|------|
+|  Nº de estados |   Nº fijo de estados antes de reiniciarse   |   Puede tener un nº variable de estados  |
+|  Aplicación   |   Generar secuencias o contar ciclos específicos  |   Control o gestión de eventos  |
+|  Flexibilidad   |   Menos flexible  |   Más flexible  |
+
+![Note]
+> No es necesario disponer de un analizador lógico externo para medir nuestro contador, podemos crear nuestro propio sistema de medición con un LEDoscopio.
 
 # Control digital de motores
 
