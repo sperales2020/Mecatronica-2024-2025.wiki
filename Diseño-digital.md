@@ -67,7 +67,7 @@ Las principales diferencias son las siguientes:
 |  Aplicación   |   Generar secuencias o contar ciclos específicos  |   Control o gestión de eventos  |
 |  Flexibilidad   |   Menos flexible  |   Más flexible  |
 
-![Note]
+> [!NOTE]
 > No es necesario disponer de un analizador lógico externo para medir nuestro contador, podemos crear nuestro propio sistema de medición con un LEDoscopio.
 
 # Control digital de motores
