@@ -39,7 +39,19 @@ El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
 
 # Señales y tiempo
 
-:construction: En proceso!
+Antes de ponernos a probar con icestudio, debemos tener claro los siguientes conceptos.
+
+## Reloj del sistema
+
+Los circuitos digitales tienen un reloj interno que marca la velocidad máxima a las que ocurren las cosas dentro de este. Además, nos permite medir el tiempo. El reloj divide el tiempo en ciclos, que es el tiempo que transcurre entre subidas de flancos.
+
+![imagen](https://github.com/user-attachments/assets/fee4b7af-9495-4591-8301-f48acbd7d8c3)
+
+Y un pulso es el tiempo que una señal está activa en un tiempo.
+
+## Contadores
+
+
 
 # Control digital de motores
 
