@@ -8,7 +8,7 @@ Y hemos comprobado que los tests pasan.
 
 ![imagen](https://github.com/user-attachments/assets/db809501-2e54-436d-9b85-7b560c33c645)
 
-# Instalación de Icestudio
+## Instalación de Icestudio
 
 Si quieres tener Icestudio en tu ordenador puedes instalarlo desde el archivo AppImage.
 
@@ -25,7 +25,7 @@ chmod +x icestudio-<version>-x86_64.AppImage
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/icestudio.png" width="800" height="600">
 
-# Domadores de bits
+## Domadores de bits
 
 Hemos trabajado con la aplicación Icestudio y hemos aprendido a encender diferentes leds con la FPGA.
 
@@ -37,11 +37,11 @@ El fichero '02. Two LEDs.ice' se corresponde con el encendido de un LED:
 
 <img src="https://github.com/sperales2020/Mecatronica-2024-2025/blob/main/icestudio/ejemplo2.png" width="800" height="600">
 
-# Señales y tiempo
+## Señales y tiempo
 
 Hemos visto que existen diferentes formas de medir el tiempo dentro de un circuito. He hecho un resumen de las más importantes.
 
-## Reloj del sistema
+### Reloj del sistema
 
 Los circuitos digitales tienen un reloj interno que marca la velocidad máxima a las que ocurren las cosas dentro de este. Además, nos permite medir el tiempo. El reloj divide el tiempo en ciclos, que es el tiempo que transcurre entre subidas de flancos.
 
@@ -49,15 +49,15 @@ Los circuitos digitales tienen un reloj interno que marca la velocidad máxima a
 
 Y un pulso es el tiempo que una señal está activa en un tiempo.
 
-## Contadores
+### Contadores
 
 Los contadores son una variable que se incrementa después de que ocurra un evento.
 
 ![Captura desde 2024-11-27 11-24-03](https://github.com/user-attachments/assets/c4881d80-4eef-46ab-98fc-55c5b3320263)
 
 Existen distintos tipos de contadores:
-* Contador de módulo M
-* Contador del sistema
+- **Contador de módulo M**
+- **Contador del sistema**
 
 Las principales diferencias son las siguientes:
 
@@ -70,7 +70,7 @@ Las principales diferencias son las siguientes:
 > [!NOTE]
 > No es necesario disponer de un analizador lógico externo para medir nuestro contador, podemos crear nuestro propio sistema de medición con un LEDoscopio.
 
-## Generador de frecuencia
+### Generador de frecuencia
 
 > [!IMPORTANT]
 > Para controlar nuestros necesitamos componentes que nos permitan obtener una señal digital de una frecuencia determinada. Para ello, implementamos generadores de frecuencia.
@@ -87,7 +87,7 @@ Los pasos a seguir para conseguir esto son los siguientes:
 El esquema en Icestudio tendrá la siguiente forma:
 ![Captura desde 2024-11-27 12-04-30](https://github.com/user-attachments/assets/441e2759-7540-400c-acfa-6e37b4553491)
 
-# Control digital de motores
+## Control digital de motores
 
 Para controlar servomotores utilizaremos un generador de señal PWM.
 
@@ -96,11 +96,11 @@ Debemos tener en cuenta que el ancho del pulso es controlado por la posición qu
 Esto que acabo de comentar podemos verlo en la siguiente imagen:
 ![Captura desde 2024-11-27 12-19-17](https://github.com/user-attachments/assets/fc90d90d-7e04-43ed-88ba-62aa797aefc4)
 
-# Procesadores en FPGA
+## Procesadores en FPGA
 
 Para crear nuestros propios periféricos podemos meter un programa en lenguaje ensamblador, RICS-V, en una FPGA.
 
-## RISC-V
+### RISC-V
 
 RISC-V es una arquitectura de conjunto de instrucciones (ISA) de hardware libre basado en un diseño de tipo RISC (conjunto de instrucciones reducido).
 
