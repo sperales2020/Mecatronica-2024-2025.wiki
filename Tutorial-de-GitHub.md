@@ -30,6 +30,6 @@ Haz click [aquí](https://docs.github.com/es/get-started/writing-on-github/getti
 > [!NOTE]
 > Si quieres hacer tu Wiki con Markdown, asegúrate de que, cuando edites la Wiki, el modo de edición indique *Markdown*.
 
-## Afianza lo aprendido
+### Afianza lo aprendido
 
 - [x] Crea tu CV y edítalo utilizando lo aprendido con Markdown.
